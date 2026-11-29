@@ -2,6 +2,27 @@
   "news": [
     {
       "d": "29 ноября 2026",
+      "t": "Бывший вратарь сборной Уругвая Муслера завершил карьеру",
+      "text": "Бывший вратарь сборной Уругвая Фернандо Муслера объявил о завершении карьеры в возрасте 40 лет.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/foreign/news/byvshiy-vratar-sbornoy-urugvaya-muslera-zavershil-kareru-2480383/"
+    },
+    {
+      "d": "29 ноября 2026",
+      "t": "Лаймер выбыл на неопределенный срок из-за травмы голеностопа",
+      "text": "Мюнхенская «Бавария» на своей странице в Х официально объявила о состоянии здоровья защитника сборной Австрии Конрада Лаймера.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/germany/news/laymer-vybyl-na-neopredelennyy-srok-iz-za-travmy-golenostopa-2480374/"
+    },
+    {
+      "d": "29 ноября 2026",
+      "t": "Лещук поддержал «Локомотив»: «Нужно собраться самим игрокам. Не х...",
+      "text": "Вратарь московского «Динамо» Игорь Лещук поделился с «СЭ» мнением о результатах «Локомотива» в сезоне-2026/27.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rfpl/news/leschuk-podderzhal-lokomotiv-nuzhno-sobratsya-samim-igrokam-ne-hochetsya-chtoby-klub-vyletal-v-fnl-2480332/"
+    },
+    {
+      "d": "29 ноября 2026",
       "t": "42-летний Тиаго Силва продлил контракт с «Флуминенсе»",
       "text": "«Флуминенсе» объявил о продлении контракта с защитником Тиаго Силвой. Новое соглашение с капитаном команды рассчитано до 31 декабр...",
       "src": "Спорт-Экспресс",
@@ -34,27 +55,6 @@
       "text": "Испанский защитник не только находится в сфере интересов топ-клубов, но и в заявке сборной Испании",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/transfers/news/chelsi-zainteresovan-v-priobretenii-zaschitnika-komo-hakobo-ramona-2479777/"
-    },
-    {
-      "d": "29 ноября 2026",
-      "t": "В Лиге чемпионов Африки и Кубке конфедерации впервые будут исполь...",
-      "text": "Африканская конфедерация футбола (CAF) официально объявила о расширении использования системы видеопомощи арбитрам (VAR) в сезоне-...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/foreign/news/v-lige-chempionov-afriki-i-kubke-konfederacii-vpervye-budut-ispolzovat-var-na-gruppovom-etape-2479762/"
-    },
-    {
-      "d": "29 ноября 2026",
-      "t": "Форвард «Штутгарта» Демирович отреагировал на сообщения об интере...",
-      "text": "Нападающий «Штутгарта» и сборной Боснии и Герцеговины Эрмедин Демирович прокомментировал возможный переход в «Ювентус» или «Милан»",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/germany/news/forvard-shtutgarta-ermedin-demirovich-otreagiroval-na-soobscheniya-ob-interese-yuventusa-i-milana-2479757/"
-    },
-    {
-      "d": "29 ноября 2026",
-      "t": "Bild: Мусиала может пропустить остаток 2026 года из-за новой трав...",
-      "text": "Полузащитник «Баварии» Джамал Мусиала, вероятно, больше не сыграет в 2026 году из-за травмы бедра.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/germany/news/bild-musiala-mozhet-propustit-ostatok-2026-goda-iz-za-novoy-travmy-2479743/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-11-29T06:14:19.529701Z"
+  "results_updated": "2026-11-29T14:39:08.252249Z"
 }
