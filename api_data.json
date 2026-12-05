@@ -1,60 +1,60 @@
 {
   "news": [
     {
-      "d": "4 декабря 2026",
+      "d": "5 декабря 2026",
+      "t": "МЛС изменит формата соревнований со следующего сезона",
+      "text": "МЛС на официальном сайте объявила о новом формате регулярного чемпионата и плей-офф.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/mls/news/mls-izmenit-formata-sorevnovaniy-so-sleduyuschego-sezona-2027-28-2482643/"
+    },
+    {
+      "d": "5 декабря 2026",
       "t": "МЛС объявила об изменении формата чемпионата и плей-офф с сезона-...",
       "text": "МЛС объявила об изменении формата проведения соревнований начиная с сезона-2027/28, сообщает пресс-служба организации.",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/mls/news/mls-obyavila-ob-izmenenii-formata-chempionata-i-pley-off-s-sezona-2027-28-2482550/"
     },
     {
-      "d": "4 декабря 2026",
+      "d": "5 декабря 2026",
       "t": "Женская сборная России по футболу во второй раз разгромила сборну...",
       "text": "Женская сборная России по футболу победила сборную Туниса в товарищеском матче — 3:0.",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/women/news/rossiya-zh-tunis-zh-schet-i-rezultat-tovarischeskogo-matcha-4-dekabrya-2026-2482493/"
     },
     {
-      "d": "4 декабря 2026",
+      "d": "5 декабря 2026",
       "t": "Хиддинк объяснил, чем отличался его подход к российским футболист...",
       "text": "Бывший главный тренер сборной России Гус Хиддинк в интервью «СЭ» рассказал, как выстраивал отношения с футболистами национальной к...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rusteam/news/gus-hiddink-obyasnil-chem-otlichalsya-ego-podhod-k-rossiyskim-futbolistam-ot-raboty-s-igrokami-v-drugih-stranah-2482347/"
     },
     {
-      "d": "4 декабря 2026",
+      "d": "5 декабря 2026",
       "t": "Хиддинк объяснил, почему решил завершить тренерскую карьеру",
       "text": "Бывший главный тренер сборной России Гус Хиддинк в интервью «СЭ» рассказал о своем отношении к тренерской работе после ухода из пр...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/foreign/news/gus-hiddink-obyasnil-pochemu-reshil-zavershit-trenerskuyu-kareru-2482345/"
     },
     {
-      "d": "4 декабря 2026",
+      "d": "5 декабря 2026",
       "t": "Хиддинк одобрил присуждение «Золотого мяча» Кейну",
       "text": "Известный голландский тренер Гус Хиддинк в интервью «СЭ» прокомментировал признание нападающего «Баварии» и сборной Англии Харри К...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/foreign/news/gus-hiddink-odobril-prisuzhdenie-zolotogo-myacha-harri-keynu-2482338/"
     },
     {
-      "d": "4 декабря 2026",
+      "d": "5 декабря 2026",
       "t": "Сампаоли может возглавить сборную Алжира",
       "text": "Бывший тренер сборной Аргентины и «Марселя» Хорхе Сампаоли является главным кандидатом на пост наставника сборной Алжира. Федераци...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/foreign/news/trener-horhe-sampaoli-mozhet-vozglavit-sbornuyu-alzhira-2482326/"
     },
     {
-      "d": "4 декабря 2026",
+      "d": "5 декабря 2026",
       "t": "Хиддинк рассказал, как расплакался после поздравлений от игроков ...",
       "text": "Бывший главный тренер сборной России Гус Хиддинк в интервью «СЭ» поделился эмоциями от видеопоздравления, которое записали для нег...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rusteam/news/gus-hiddink-rasskazal-kak-rasplakalsya-posle-pozdravleniy-ot-igrokov-sbornoy-rossii-s-80-letiem-2482319/"
-    },
-    {
-      "d": "4 декабря 2026",
-      "t": "Хиддинк рассказал, что ему не позволили возглавить сборную Кот-д'...",
-      "text": "Бывший главный тренер сборной России Гус Хиддинк в интервью «СЭ» признался, что до сих пор сожалеет об упущенной возможности пораб...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/world/news/gus-hiddink-rasskazal-chto-emu-ne-pozvolili-vozglavit-sbornuyu-kot-divuara-na-chm-2010-2482311/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-04T22:58:02.165776Z"
+  "results_updated": "2026-12-05T04:08:58.551539Z"
 }
