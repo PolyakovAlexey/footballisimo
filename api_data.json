@@ -2,6 +2,20 @@
   "news": [
     {
       "d": "6 декабря 2026",
+      "t": "Аршавин считает, что никто из Медиалиги не заиграл бы в профессио...",
+      "text": "Бывший футболист сборной России Андрей Аршавин в разговоре с «СЭ» оценил уровень игроков Медиалиги.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/media-football-league/news/arshavin-schitaet-chto-nikto-iz-medialigi-ne-zaigral-by-v-professionalnom-futbole-2483298/"
+    },
+    {
+      "d": "6 декабря 2026",
+      "t": "Аршавин о протесте фанатов «Манчестер Юнайтед»: «Футболистам нече...",
+      "text": "Бывший футболист сборной России Андрей Аршавин в разговоре с «СЭ» прокомментировал акцию протеста болельщиков «Манчестер Юнайтед»,...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/england/news/arshavin-o-proteste-fanatov-manchester-yunayted-futbolistam-nechego-boyatsya-ih-zaschityat-2483286/"
+    },
+    {
+      "d": "6 декабря 2026",
       "t": "Роберто Фернандес — о шансах «Динамо» на чемпионство: «Надо идти ...",
       "text": "Защитник московского «Динамо» Роберто Фернандес оценил шансы бело-голубых на чемпионство в сезоне-2026/27.",
       "src": "Спорт-Экспресс",
@@ -41,20 +55,6 @@
       "text": "Молодежная футбольная лига назвала обладателей индивидуальных наград по итогам сезона-2026 в дивизионе Б.",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/yflrussia/news/napadayuschiy-sochi-pokidin-priznan-luchshim-igrokom-diviziona-b-molodezhnoy-ligi-po-itogam-sezona-2026-2482852/"
-    },
-    {
-      "d": "6 декабря 2026",
-      "t": "The Guardian: ФИФА могла покрыть налоги Инфантино в США на сумму ...",
-      "text": "ФИФА могла покрыть около 4 миллионов долларов налоговых обязательств президента организации Джанни Инфантино в США за 2024-2026 го...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/foreign/news/the-guardian-fifa-mogla-pokryt-nalogi-infantino-v-ssha-na-summu-okolo-4-millionov-dollarov-2482737/"
-    },
-    {
-      "d": "6 декабря 2026",
-      "t": "Россия вообще не упомянута в сборнике УЕФА о Евро-2028 и его жере...",
-      "text": "Союз европейских футбольных ассоциаций (УЕФА) составил официальный сборник к жеребьевке отборочного турнира Евро-2028.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/rusteam/news/rossiya-voobsche-ne-upomyanuta-v-sbornike-uefa-o-evro-2028-i-ego-zherebevke-2482722/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-06T18:35:07.914387Z"
+  "results_updated": "2026-12-06T19:44:08.782027Z"
 }
