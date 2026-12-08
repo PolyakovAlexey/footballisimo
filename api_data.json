@@ -2,6 +2,27 @@
   "news": [
     {
       "d": "8 декабря 2026",
+      "t": "ВАР чаще всего помогали ЦСКА и «Балтике»",
+      "text": "В матчах 17 туров чемпионата России-2026/27 произошло 63 ВАР-вмешательства.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rfpl/news/var-chasche-vsego-pomogali-cska-i-baltike-2483814/"
+    },
+    {
+      "d": "8 декабря 2026",
+      "t": "Руни выиграл британское реалити-шоу в австралийских джунглях",
+      "text": "Бывший нападающий «Манчестер Юнайтед» и сборной Англии Уэйн Руни стал победителем британского реалити-шоу I'm a Celebrity... Get M...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/england/news/runi-vyigral-britanskoe-realiti-shou-v-avstraliyskih-dzhunglyah-2483794/"
+    },
+    {
+      "d": "8 декабря 2026",
+      "t": "Нападающий «Брюгге» Тресольди определится с выбором сборной после...",
+      "text": "Нападающий «Брюгге» Никколо Тресольди рассказал в интервью Sky Sport Italia, что продолжает выбирать между сборными Италии и Герма...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/germany/news/napadayuschiy-bryugge-tresoldi-opredelitsya-s-vyborom-sbornoy-posle-molodezhnogo-evro-2027-2483752/"
+    },
+    {
+      "d": "8 декабря 2026",
       "t": "Месси: «Вторая половина 2026 года была для меня очень, очень слож...",
       "text": "Нападающий «Интер Майами» Лионель Месси рассказал о трудностях, с которыми столкнулся в сезоне-2026.",
       "src": "Спорт-Экспресс",
@@ -34,27 +55,6 @@
       "text": "Статистический портал Sofascore включил российского голкипера «Пари Сен-Жермен» Матвея Сафонова в тройку лучших вратарей чемпионат...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/france/news/safonov-voshel-v-troyku-luchshih-vratarey-ligi-1-po-predotvraschennym-golam-po-versii-sofascore-2483566/"
-    },
-    {
-      "d": "8 декабря 2026",
-      "t": "Sky Sports: Пикфорда оштрафовали на 86 666 фунтов и начислили пят...",
-      "text": "Вратарь сборной Англии и «Эвертона» Джордан Пикфорд получил штраф в размере 86 666 фунтов за нарушение правил дорожного движения н...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/england/news/sky-sports-pikforda-oshtrafovali-na-86-666-funtov-i-nachislili-pyat-shtrafnyh-ballov-za-narushenie-pdd-2483565/"
-    },
-    {
-      "d": "8 декабря 2026",
-      "t": "Сборной Белоруссии разрешили допускать болельщиков на номинально ...",
-      "text": "УЕФА разрешил сборной Белоруссии проводить номинально домашние матчи квалификации крупных турниров и Лиги наций в присутствии боле...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/belorussiya/news/sbornoy-belorussii-razreshili-dopuskat-bolelschikov-na-nominalno-domashnie-matchi-na-neytralnom-pole-2483553/"
-    },
-    {
-      "d": "8 декабря 2026",
-      "t": "Махачкалинское «Динамо» начнет подготовку ко второй части сезона ...",
-      "text": "Махачкалинское «Динамо» определило сроки подготовки ко второй части сезона-2026/27. Команда вернется к тренировкам 13 января после...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/rfpl/news/mahachkalinskoe-dinamo-nachnet-podgotovku-ko-vtoroy-chasti-sezona-11-yanvarya-2483537/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-08T04:46:15.251983Z"
+  "results_updated": "2026-12-08T10:13:39.586084Z"
 }
