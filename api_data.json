@@ -2,6 +2,13 @@
   "news": [
     {
       "d": "8 декабря 2026",
+      "t": "Батраков стал третьим российским легионером с 5 результативными д...",
+      "text": "Полузащитник «Галатасарая» Алексей Батраков набрал 5 очков по системе «гол+пас» в Лиге чемпионов сезона-2026/27.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/champions-league/news/batrakov-stal-tretim-rossiyskim-legionerom-s-5-rezultativnymi-deystviyami-za-sezon-v-lige-chempionov-2484095/"
+    },
+    {
+      "d": "8 декабря 2026",
       "t": "El Nacional: «Барселона» готова предложить 50 миллионов евро за з...",
       "text": "«Барселона» рассматривает возможность приобретения защитника «Атлетико» и сборной Словакии Давида Ганцко и готова предложить за фу...",
       "src": "Спорт-Экспресс",
@@ -48,13 +55,6 @@
       "text": "Рыночная стоимость вратаря «ПСЖ» и сборной России Матвея Сафонова после обновления на портале Transfermarkt выросла до 35 миллионо...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/france/news/safonov-voshel-v-shesterku-samyh-dorogih-vratarey-mira-po-versii-transfermarkt-2483918/"
-    },
-    {
-      "d": "8 декабря 2026",
-      "t": "Помощь ВАР чаще всего требовалась Фролову, Абросимову и Танашеву",
-      "text": "В чемпионате России-2026/27 больше всего вмешательств видеоарбитров зафиксировано в матчах, которые обслуживал Антон Фролов (8).",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/rfpl/news/pomosch-var-chasche-vsego-trebovalas-frolovu-abrosimovu-i-tanashevu-2483902/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-08T19:58:54.656160Z"
+  "results_updated": "2026-12-08T21:48:28.342110Z"
 }
