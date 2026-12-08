@@ -2,6 +2,27 @@
   "news": [
     {
       "d": "8 декабря 2026",
+      "t": "El Nacional: «Барселона» готова предложить 50 миллионов евро за з...",
+      "text": "«Барселона» рассматривает возможность приобретения защитника «Атлетико» и сборной Словакии Давида Ганцко и готова предложить за фу...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/spain/news/el-nacional-barselona-gotova-predlozhit-50-millionov-evro-za-zaschitnika-atletiko-gancko-2484030/"
+    },
+    {
+      "d": "8 декабря 2026",
+      "t": "Сборная России не сыграет на молодежном чемпионате Европы 2029 го...",
+      "text": "Молодежная сборная России по футболу не допущена к участию в чемпионате Европы 2029 года.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/juniors/news/sbornaya-rossii-ne-sygraet-na-molodezhnom-chempionate-evropy-2029-goda-2484044/"
+    },
+    {
+      "d": "8 декабря 2026",
+      "t": "Источник: экс-тренер сборной Португалии Мартинес может возглавить...",
+      "text": "Бывший главный тренер сборных Португалии и Бельгии Роберто Мартинес ведет переговоры о назначении на пост главного тренера сборной...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/foreign/news/istochnik-eks-trener-sbornoy-portugalii-martines-mozhet-vozglavit-alzhir-2484033/"
+    },
+    {
+      "d": "8 декабря 2026",
       "t": "Призеру Олимпиады-1992 Ковальчику грозит до трех лет тюрьмы за ра...",
       "text": "Серебряному призеру Олимпийских игр 1992 года в составе сборной Польши по футболу Войцеху Ковальчику грозит до трех лет лишения св...",
       "src": "Спорт-Экспресс",
@@ -34,27 +55,6 @@
       "text": "В чемпионате России-2026/27 больше всего вмешательств видеоарбитров зафиксировано в матчах, которые обслуживал Антон Фролов (8).",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rfpl/news/pomosch-var-chasche-vsego-trebovalas-frolovu-abrosimovu-i-tanashevu-2483902/"
-    },
-    {
-      "d": "8 декабря 2026",
-      "t": "Глеб — о допуске белорусских болельщиков на матчи сборной: «Шаг в...",
-      "text": "Бывший футболист сборной Белоруссии Александр Глеб в разговоре с «СЭ» прокомментировал решение УЕФА разрешить белорусским болельщи...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/nation-league/news/gleb-o-dopuske-belorusskih-bolelschikov-na-matchi-sbornoy-shag-v-pozitivnom-napravlenii-2483899/"
-    },
-    {
-      "d": "8 декабря 2026",
-      "t": "Руни объяснил, зачем участвовал в реалити-шоу: «Хотел, чтобы люди...",
-      "text": "Бывший нападающий сборной Англии Уэйн Руни рассказал, что принял участие в реалити-шоу I'm a Celebrity... Get Me Out of Here! на т...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/england/news/runi-obyasnil-zachem-uchastvoval-v-realiti-shou-hotel-chtoby-lyudi-uvideli-menya-nastoyaschego-2483896/"
-    },
-    {
-      "d": "8 декабря 2026",
-      "t": "Нигматуллин положительно оценивает возможное назначение Талалаева...",
-      "text": "Бывший вратарь сборной России Руслан Нигматуллин в разговоре с «СЭ» поделился мнением о том, кто может стать главным тренером «Лок...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/rfpl/news/nigmatullin-polozhitelno-ocenivaet-vozmozhnoe-naznachenie-talalaeva-v-lokomotiv-mozhet-vernut-komandu-naverh-2483861/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-08T17:18:31.882902Z"
+  "results_updated": "2026-12-08T19:58:54.656160Z"
 }
