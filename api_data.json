@@ -2,6 +2,13 @@
   "news": [
     {
       "d": "10 декабря 2026",
+      "t": "«Реал» гарантировал себе выход в 1/8 финала Лиги чемпионов сезона...",
+      "text": "«Реал» победил «Арсенал» (4:2) в гостевом матче 6-го тура общего этапа Лиги чемпионов.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/champions-league/news/real-garantiroval-sebe-vyhod-v-1-8-finala-ligi-chempionov-sezona-2026-27-2484570/"
+    },
+    {
+      "d": "10 декабря 2026",
       "t": "Спартак U-17 сыграл вничью со сборной Аргентины на турнире в Чили",
       "text": "Юношеская команда «Спартака» (U-17) сыграла вничью со сборной Аргентины в первом матче международного турнира Copa UC 2026 — 1:1.",
       "src": "Спорт-Экспресс",
@@ -48,13 +55,6 @@
       "text": "Бывший вратарь сборной России Руслан Нигматуллин в разговоре с «СЭ» поделился мнением о желании Дмитрия Игдисамова уйти в отставку...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rfpl/news/nigmatullin-ob-igdisamove-v-cska-hochu-chtoby-trener-prodelavshiy-takoy-put-zasluzhil-esche-shans-2484313/"
-    },
-    {
-      "d": "10 декабря 2026",
-      "t": "Пименов: «Если Батраков продолжит так играть, то у него есть шанс...",
-      "text": "Бывший футболист сборной России Руслан Пименов оценил выступление полузащитника «Галатасарая» Алексея Батракова в Лиге чемпионов и...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/champions-league/news/pimenov-esli-batrakov-prodolzhit-tak-igrat-to-u-nego-est-shansy-popast-v-simvolicheskuyu-sbornuyu-sezona-lch-2484295/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-10T00:39:28.761977Z"
+  "results_updated": "2026-12-10T02:03:40.782256Z"
 }
