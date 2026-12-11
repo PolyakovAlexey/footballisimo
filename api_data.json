@@ -2,6 +2,20 @@
   "news": [
     {
       "d": "11 декабря 2026",
+      "t": "Аршавин рассказал о планах на ближайшие путешествия: «Хочу в Анта...",
+      "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» высказался о своей популярности.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rfpl/news/arshavin-rasskazal-o-planah-na-blizhayshie-puteshestviya-hochu-v-antarktidu-k-pingvinam-2484958/"
+    },
+    {
+      "d": "11 декабря 2026",
+      "t": "Аршавин считает формат Лиги чемпионов оптимальным вариантом для К...",
+      "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» поделился мнением о возможном изменении формата FONBET Кубка России...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rus_cup/news/arshavin-schitaet-format-ligi-chempionov-optimalnym-variantom-dlya-kubka-rossii-2484956/"
+    },
+    {
+      "d": "11 декабря 2026",
       "t": "Аршавин не верит в тренерскую карьеру Мостового: «Он не стремится...",
       "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» ответил на вопрос о тренерской карьере Александра Мостового.",
       "src": "Спорт-Экспресс",
@@ -41,20 +55,6 @@
       "text": "Юношеская команда «Спартака» (U-17) победила сборную Перу в своем втором матче международного турнира Copa UC 2026 — 1:0.",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/yflrussia/news/spartak-u-17-obygral-sbornuyu-peru-na-turnire-v-chili-2484903/"
-    },
-    {
-      "d": "11 декабря 2026",
-      "t": "Аршавин назвал «Барселону» идеальным клубом для Батракова: «По ст...",
-      "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» оценил перспективы полузащитника «Галатасарая» Алексея Батракова в ...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/turkey/news/arshavin-nazval-barselonu-idealnym-klubom-dlya-batrakova-po-stilyu-i-myshleniyu-sootvetstvuet-2484895/"
-    },
-    {
-      "d": "11 декабря 2026",
-      "t": "Аршавин пошутил о реакции Газзаева на семь пропущенных мячей ЦСКА...",
-      "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» пошутил о том, как Валерий Газзаев отреагировал бы на поражение ЦСК...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/rfpl/news/arshavin-poshutil-o-reakcii-gazzaeva-na-sem-propuschennyh-myachey-cska-berezuckih-vymyl-by-i-vysushil-2484892/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-11T06:51:13.792646Z"
+  "results_updated": "2026-12-11T07:54:18.293287Z"
 }
