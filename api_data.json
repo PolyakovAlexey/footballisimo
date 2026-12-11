@@ -2,6 +2,20 @@
   "news": [
     {
       "d": "11 декабря 2026",
+      "t": "Аршавин признался, что ему нравится игра «Спартака»: «Шли бы перв...",
+      "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» поделился мнением о результатах «Спартака».",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/news/arshavin-priznalsya-chto-emu-nravitsya-igra-spartaka-shli-by-pervymi-esli-by-barko-byl-v-poslednih-matchah-2484947/"
+    },
+    {
+      "d": "11 декабря 2026",
+      "t": "Аршавин о судействе: «Арбитры просто не понимают футбол, а ЭСК по...",
+      "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» поделился мнением о судействе в российском футболе.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rfpl/news/arshavin-o-sudeystve-arbitry-prosto-ne-ponimayut-futbol-a-esk-poteryal-avtoritet-uzhe-davno-2484944/"
+    },
+    {
+      "d": "11 декабря 2026",
       "t": "«Спартак» U-17 обыграл сборную Перу на турнире в Чили",
       "text": "Юношеская команда «Спартака» (U-17) победила сборную Перу в своем втором матче международного турнира Copa UC 2026 — 1:0.",
       "src": "Спорт-Экспресс",
@@ -41,20 +55,6 @@
       "text": "Вратарь «ПСЖ» Матвей Сафонов и полузащитник «Галатасарая» Алексей Батраков не попали в символическую сборную по итогам 6-го тура о...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/champions-league/news/safonov-i-batrakov-ne-voshli-v-simvolicheskuyu-sbornuyu-nedeli-ligi-chempionov-2484819/"
-    },
-    {
-      "d": "11 декабря 2026",
-      "t": "Италия сыграет с Испанией в финале юношеского чемпионата мира по ...",
-      "text": "Сборная Италии разгромила Францию в полуфинале чемпионата мира по футболу среди игроков до 17 лет — 3:0.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/juniors/news/italiya-sygraet-s-ispaniey-v-finale-yunosheskogo-chempionata-mira-po-futbolu-2484818/"
-    },
-    {
-      "d": "11 декабря 2026",
-      "t": "Сафонов делит пятое место по количеству сейвов в Лиге чемпионов",
-      "text": "Вратарь «ПСЖ» Матвей Сафонов делит пятое место в списке голкиперов по количеству отраженных ударов в Лиге чемпионов сезона-2026/27...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/champions-league/news/vratar-pszh-matvey-safonov-delit-5-mesto-po-kolichestvu-seyvov-v-lige-chempionov-posle-6-tura-obschego-etapa-2026-27-2484751/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-11T03:05:54.282674Z"
+  "results_updated": "2026-12-11T05:04:18.371050Z"
 }
