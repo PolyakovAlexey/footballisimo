@@ -2,10 +2,31 @@
   "news": [
     {
       "d": "11 декабря 2026",
+      "t": "Аршавин не верит в тренерскую карьеру Мостового: «Он не стремится...",
+      "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» ответил на вопрос о тренерской карьере Александра Мостового.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rfpl/news/arshavin-ne-verit-v-trenerskuyu-kareru-mostovogo-on-ne-stremitsya-k-etomu-2484955/"
+    },
+    {
+      "d": "11 декабря 2026",
+      "t": "Аршавин — о Собчак: «Несколько раз звала меня на интервью, но при...",
+      "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» поделился эмоциями от общения с известной журналисткой Ксенией Собч...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rfpl/news/arshavin-o-sobchak-neskolko-raz-zvala-menya-na-intervyu-no-priznayus-ya-boyus-2484954/"
+    },
+    {
+      "d": "11 декабря 2026",
+      "t": "Аршавин — о возможном бое Мостового и Слуцкого: «Надеюсь, этого н...",
+      "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» поделился мнением о возможном бое бывшего игрока «Спартака» Алексан...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rfpl/news/arshavin-o-vozmozhnom-boe-mostovogo-i-sluckogo-nadeyus-etogo-ne-budet-vse-zashlo-slishkom-daleko-2484950/"
+    },
+    {
+      "d": "11 декабря 2026",
       "t": "Аршавин признался, что ему нравится игра «Спартака»: «Шли бы перв...",
       "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» поделился мнением о результатах «Спартака».",
       "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/news/arshavin-priznalsya-chto-emu-nravitsya-igra-spartaka-shli-by-pervymi-esli-by-barko-byl-v-poslednih-matchah-2484947/"
+      "url": "https://www.sport-express.ru/football/rfpl/news/arshavin-priznalsya-chto-emu-nravitsya-igra-spartaka-shli-by-pervymi-esli-by-barko-byl-v-poslednih-matchah-2484947/"
     },
     {
       "d": "11 декабря 2026",
@@ -34,27 +55,6 @@
       "text": "Бывший футболист сборной России Андрей Аршавин в интервью «СЭ» пошутил о том, как Валерий Газзаев отреагировал бы на поражение ЦСК...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rfpl/news/arshavin-poshutil-o-reakcii-gazzaeva-na-sem-propuschennyh-myachey-cska-berezuckih-vymyl-by-i-vysushil-2484892/"
-    },
-    {
-      "d": "11 декабря 2026",
-      "t": "«Малага» рассталась с главным тренером Фунесом за два дня до матч...",
-      "text": "«Малага» расторгла контракт с главным тренером Хуанфраном Фунесом по соглашению сторон, сообщает пресс-служба испанского клуба. По...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/spain/news/futbolnyy-klub-malaga-otpravil-v-otstavku-glavnogo-trenera-huanfrana-funesa-10-dekabrya-2026-goda-2484880/"
-    },
-    {
-      "d": "11 декабря 2026",
-      "t": "Роберто Мартинес согласился возглавить сборную Катара",
-      "text": "Испанский тренер Роберто Мартинес согласился возглавить сборную Катара, сообщает инсайдер Фабрицио Романо.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/foreign/news/roberto-martines-soglasilsya-vozglavit-sbornuyu-katara-2484825/"
-    },
-    {
-      "d": "11 декабря 2026",
-      "t": "Сафонов и Батраков не вошли в символическую сборную недели Лиги ч...",
-      "text": "Вратарь «ПСЖ» Матвей Сафонов и полузащитник «Галатасарая» Алексей Батраков не попали в символическую сборную по итогам 6-го тура о...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/champions-league/news/safonov-i-batrakov-ne-voshli-v-simvolicheskuyu-sbornuyu-nedeli-ligi-chempionov-2484819/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-11T05:04:18.371050Z"
+  "results_updated": "2026-12-11T06:51:13.792646Z"
 }
