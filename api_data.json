@@ -2,10 +2,38 @@
   "news": [
     {
       "d": "13 декабря 2026",
+      "t": "США разгромили Ямайку в первом матче при Черундоло",
+      "text": "Сборная США победила сборную Ямайки в товарищеском матче — 4:0. Игра прошла в Майами.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/friendly/news/ssha-yamayka-schet-4-0-rezultat-tovarischeskogo-matcha-2486016/"
+    },
+    {
+      "d": "13 декабря 2026",
+      "t": "«Спартак» U17 победил «Универсидад Католика» и занял 3-е место на...",
+      "text": "«Спартак» U17 победил «Универсидад Католика» (Сантьяго) в матче за третье место на турнире Copa UC 2026 в Чили — 2:0.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/yflrussia/news/spartak-u17-universidad-katolika-schet-2-0-rezultat-matcha-za-3-e-mesto-na-turnire-copa-uc-2026-2486014/"
+    },
+    {
+      "d": "13 декабря 2026",
+      "t": "Нападающая «Спартака» Микаелян признана лучшим игроком ЮФЛ среди ...",
+      "text": "Подведены итоги сезона-2026 Юношеской футбольной лиги среди девушек до 16 лет.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/yflrussia/news/napadayuschaya-spartaka-mikaelyan-priznana-luchshim-igrokom-yufl-sredi-devushek-do-16-let-2486001/"
+    },
+    {
+      "d": "13 декабря 2026",
       "t": "Харри Кейн признан спортсменом года по версии BBC",
       "text": "Нападающий «Баварии» и сборной Англии Харри Кейн получил награду BBC Sports Personality of the Year по итогам 2026 года, сообщает ...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/germany/news/harri-keyn-priznan-sportsmenom-goda-po-versii-bbc-2485966/"
+    },
+    {
+      "d": "13 декабря 2026",
+      "t": "«Бавария» сыграет с «Аугсбургом» в четвертьфинале Кубка Германии",
+      "text": "В Дортмунде состоялась жеребьевка четвертьфинала Кубка Германии сезона-2026/27. Действующий обладатель трофея «Бавария» сыграет на...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/germany/news/bavariya-sygraet-s-augsburgom-v-chetvertfinale-kubka-germanii-itogi-zherebevki-v-sezone-2026-27-2485993/"
     },
     {
       "d": "13 декабря 2026",
@@ -23,38 +51,10 @@
     },
     {
       "d": "13 декабря 2026",
-      "t": "Лапорта назвал победу в Лиге чемпионов главной целью «Барселоны» ...",
-      "text": "Президент «Барселоны» Жоан Лапорта заявил, что каталонский клуб нацелен выиграть Лигу чемпионов в сезоне-2026/27.",
+      "t": "Сенегал впервые завоевал бронзу юношеского чемпионата мира по фут...",
+      "text": "Сборная Сенегала обыграла Францию в матче за третье место чемпионата мира по футболу среди игроков не старше 17 лет — 1:0. Турнир ...",
       "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/champions-league/news/laporta-nazval-pobedu-v-lige-chempionov-glavnoy-celyu-barselony-na-sezon-2485843/"
-    },
-    {
-      "d": "13 декабря 2026",
-      "t": "«Барселона» может досрочно расторгнуть контракт с Кристенсеном из...",
-      "text": "«Барселона» имеет право в одностороннем порядке прекратить сотрудничество с защитником Андреасом Кристенсеном по окончании сезона-...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/spain/news/barselona-mozhet-dosrochno-rastorgnut-kontrakt-s-kristensenom-iz-za-specialnogo-punkta-2485806/"
-    },
-    {
-      "d": "13 декабря 2026",
-      "t": "«Ванкувер» обыграл «Сент-Луис» в полуфинале плей-офф МЛС",
-      "text": "«Ванкувер» победил «Сент-Луис» в домашнем полуфинальном матче плей-офф МЛС — 2:0.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/mls/news/vankuver-sent-luis-schet-2-0-rezultat-polufinalnogo-matcha-pley-off-mls-13-dekabrya-2026-2485721/"
-    },
-    {
-      "d": "13 декабря 2026",
-      "t": "«Нью-Ингленд Революшн» обыграл «Шарлотт» и вышел в финал плей-офф...",
-      "text": "«Нью-Ингленд Революшн» победил «Шарлотт» в домашнем матче 1/2 финала плей-офф МЛС — 2:0.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/mls/news/nyu-inglend-revolyushn-sharlott-schet-i-rezultat-matcha-1-2-finala-mls-13-dekabrya-2026-2485702/"
-    },
-    {
-      "d": "13 декабря 2026",
-      "t": "«Спартак» U-17 проиграл «Расингу» в полуфинале турнира в Чили",
-      "text": "«Спартак» U-17 проиграл аргентинскому «Расингу» в полуфинале турнира Copa UC-2026 в Чили — 0:2.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/yflrussia/news/rasing-spartak-u17-schet-2-0-rezultat-polufinala-turnira-copa-uc-2026-13-dekabrya-2026-2485689/"
+      "url": "https://www.sport-express.ru/football/juniors/news/sbornaya-senegala-obygrala-franciyu-i-vpervye-zavoevala-bronzu-yunosheskogo-chempionata-mira-po-futbolu-2485986/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-13T20:29:46.032822Z"
+  "results_updated": "2026-12-13T23:26:50.536692Z"
 }
