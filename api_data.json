@@ -2,6 +2,34 @@
   "news": [
     {
       "d": "16 декабря 2026",
+      "t": "Пандев назначен исполняющим обязанности главного тренера сборной ...",
+      "text": "Бывший нападающий «Интера» Горан Пандев назначен исполняющим обязанности главного тренера сборной Северной Македонии, сообщает пре...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/foreign/news/pandev-naznachen-ispolnyayuschim-obyazannosti-glavnogo-trenera-sbornoy-severnoy-makedonii-2486979/"
+    },
+    {
+      "d": "16 декабря 2026",
+      "t": "ФИФА выделила Южной Америке три дополнительные прямые путевки на ...",
+      "text": "ФИФА одобрила три дополнительные прямые путевки для стран Южной Америки на чемпионат мира 2030 года, сообщает пресс-служба КОНМЕБО...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/world/news/fifa-vydelila-yuzhnoy-amerike-tri-dopolnitelnye-pryamye-putevki-na-chm-2030-2486951/"
+    },
+    {
+      "d": "16 декабря 2026",
+      "t": "ФИФА отклонила призывы расследовать планы по продаже части прав н...",
+      "text": "Международная федерация футбола (ФИФА) отклонила призывы к независимому расследованию проекта FIFA Forward Enterprise, сообщает Re...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/world/news/fifa-otklonila-prizyvy-rassledovat-plany-po-prodazhe-chasti-prav-na-chm-2486914/"
+    },
+    {
+      "d": "16 декабря 2026",
+      "t": "Канчельскис: «Вылет «Манчестер Юнайтед» в Чемпионшип станет для м...",
+      "text": "Бывший полузащитник «Манчестер Юнайтед» и сборной России Андрей Канчельскис поделился с «СЭ» мнением о возможном вылете английской...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/england/news/kanchelskis-vylet-manchester-yunayted-v-chempionship-stanet-dlya-menya-lichnoy-tragediey-2486904/"
+    },
+    {
+      "d": "16 декабря 2026",
       "t": "Матчи «Спартака» доверили только девяти судьям. К нему особое отн...",
       "text": "Анализ 136 матчей 17 туров чемпионата России-2026/27 выявил существенные различия в практике судейских назначений.",
       "src": "Спорт-Экспресс",
@@ -27,34 +55,6 @@
       "text": "Бывший футболист сборной России Дмитрий Тарасов в разговоре с «СЭ» поделился мнением о возможном трансфере полузащитника ЦСКА Матв...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rfpl/news/tarasov-o-vozmozhnom-transfere-kislyaka-v-galatasaray-nuzhno-probovat-i-pytatsya-razvivatsya-2486682/"
-    },
-    {
-      "d": "16 декабря 2026",
-      "t": "Бывший капитан сборной США Тим Рим завершил карьеру в 39 лет",
-      "text": "Бывший защитник и капитан сборной США Тим Рим объявил о завершении профессиональной карьеры в возрасте 39 лет.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/foreign/news/byvshiy-kapitan-sbornoy-ssha-tim-rim-zavershil-kareru-v-39-let-2486648/"
-    },
-    {
-      "d": "16 декабря 2026",
-      "t": "Месси — о награде MVP сезона в МЛС: «Командные трофеи гораздо важ...",
-      "text": "Нападающий «Интер Майами» Лионель Месси прокомментировал признание самым ценным игроком сезона-2026 в МЛС.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/mls/news/messi-o-nagrade-mvp-sezona-v-mls-komandnye-trofei-gorazdo-vazhnee-individualnyh-2486591/"
-    },
-    {
-      "d": "16 декабря 2026",
-      "t": "Месси третий год подряд признан самым ценным игроком МЛС",
-      "text": "Нападающий «Интер Майами» Лионель Месси признан самым ценным игроком (MVP) сезона-2026 в МЛС, сообщает пресс-служба лиги.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/mls/news/messi-tretiy-god-podryad-priznan-samym-cennym-igrokom-mls-2486588/"
-    },
-    {
-      "d": "16 декабря 2026",
-      "t": "Черчесов оценил выступления Сафонова и Батракова в Европе",
-      "text": "Бывший тренер сборной России Станислав Черчесов поделился с «СЭ» мнением об игре полузащитника «Галатасарая» Алексея Батракова и г...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/champions-league/news/cherchesov-ocenil-vystupleniya-safonova-i-batrakova-v-evrope-2486541/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-16T11:19:01.477821Z"
+  "results_updated": "2026-12-16T16:23:30.158881Z"
 }
