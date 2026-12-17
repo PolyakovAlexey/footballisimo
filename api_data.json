@@ -2,6 +2,13 @@
   "news": [
     {
       "d": "17 декабря 2026",
+      "t": "Бабаев выбрал лучшего футболиста России 2026 года",
+      "text": "В полночь «СЭ» назовет лучшего футболиста 2026 года в России.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rfpl/news/babaev-vybral-luchshego-futbolista-rossii-2026-goda-2487371/"
+    },
+    {
+      "d": "17 декабря 2026",
       "t": "Семак назвал Глушенкова лучшим игроком России 2026 года",
       "text": "В полночь «СЭ» назовет лучшего футболиста 2026 года в России.",
       "src": "Спорт-Экспресс",
@@ -48,13 +55,6 @@
       "text": "Союз европейских футбольных ассоциаций (УЕФА) завтра, 18 декабря, опубликует списки претендентов на награды лучшим арбитрам 2026 г...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/sudejstvo/news/uefa-18-dekabrya-nazovet-pretendentov-na-pervye-nagrady-luchshim-arbitram-goda-2487199/"
-    },
-    {
-      "d": "17 декабря 2026",
-      "t": "Тарасов верит, что Батраков пойдет по стопам Хвичи: «У Алексея ес...",
-      "text": "Бывший футболист сборной России Дмитрий Тарасов поделился с «СЭ» мнением об игре полузащитника «Галатасарая» Алексея Батракова.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/turkey/news/tarasov-verit-chto-batrakov-poydet-po-stopam-hvichi-u-alekseya-est-perspektiva-igrat-v-reale-pszh-barselone-2487168/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-17T16:19:45.074594Z"
+  "results_updated": "2026-12-17T17:29:22.669709Z"
 }
