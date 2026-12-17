@@ -2,6 +2,13 @@
   "news": [
     {
       "d": "17 декабря 2026",
+      "t": "Карседо включил Сафонова, Кордобу и Сперцяна в тройку лучших футб...",
+      "text": "В полночь «СЭ» назовет лучшего футболиста 2026 года в России.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rfpl/news/karsedo-vklyuchil-safonova-kordobu-i-spercyana-v-troyku-luchshih-futbolistov-rossii-2026-goda-2487425/"
+    },
+    {
+      "d": "17 декабря 2026",
       "t": "Кисляк — о «Золотом мяче»: «Вся первая тройка могла получить, но ...",
       "text": "Полузащитник ЦСКА Матвей Кисляк считает итоги «Золотого мяча» 2026 года справедливыми.",
       "src": "Спорт-Экспресс",
@@ -48,13 +55,6 @@
       "text": "Генеральный секретарь Российского футбольного союза (РФС) Максим Митрофанов рассказал о планах национальной команды на 2027 год.",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rusteam/news/gensek-rfs-mitrofanov-o-planah-sbornoy-na-2027-god-nasha-zadacha-igrat-10-iz-10-vstrech-v-poslednie-gody-eto-udaetsya-2487234/"
-    },
-    {
-      "d": "17 декабря 2026",
-      "t": "Митрофанов: «Планы — сыграть еще один матч сборной в марте в Росс...",
-      "text": "Генеральный секретарь Российского футбольного союза (РФС) Максим Митрофанов рассказал, что в марте 2027 года национальная команда ...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/rusteam/news/gensek-rfs-maksim-mitrofanov-plany-sygrat-esche-odin-match-sbornoy-v-marte-v-rossii-2487227/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-17T18:43:57.775953Z"
+  "results_updated": "2026-12-17T20:15:42.685182Z"
 }
