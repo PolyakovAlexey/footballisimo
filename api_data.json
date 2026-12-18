@@ -1,60 +1,60 @@
 {
   "news": [
     {
-      "d": "17 декабря 2026",
+      "d": "18 декабря 2026",
+      "t": "Дешам опроверг слухи о конфликте с Зиданом",
+      "text": "Экс-главный тренер сборной Франции Дидье Дешам опроверг слухи о конфликте с нынешним тренером французов Зинедином Зиданом.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/france/news/desham-oproverg-sluhi-o-konflikte-s-zidanom-2487500/"
+    },
+    {
+      "d": "18 декабря 2026",
       "t": "Определились все участники плей-офф Лиги конференций",
       "text": "В четверг, 17 декабря, были сыграны матчи 6-го тура общего этапа Лиги конференций.",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/liga-konferencij/news/opredelilis-vse-uchastniki-pley-off-ligi-konferenciy-2487491/"
     },
     {
-      "d": "17 декабря 2026",
+      "d": "18 декабря 2026",
       "t": "«Кайрат» на выезде проиграл «Твенте» и не вышел в плей-офф Лиги к...",
       "text": "«Твенте» обыграл «Кайрат» в матче 6-го тура общего этапа Лиги конференций — 1:0.",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/liga-konferencij/news/tvente-kayrat-schet-1-0-rezultat-matcha-obschego-etapa-ligi-konferenciy-17-dekabrya-2026-goda-2487490/"
     },
     {
-      "d": "17 декабря 2026",
+      "d": "18 декабря 2026",
       "t": "«Монако» разгромил «Линколн» и с первого места вышел в плей-офф Л...",
       "text": "«Монако» выиграл у «Линколна» в матче 6-го тура общего этапа Лиги конференций — 6:0.",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/liga-konferencij/news/monako-linkoln-schet-6-0-rezultat-matcha-obschego-etapa-ligi-konferenciy-17-dekabrya-2026-goda-2487485/"
     },
     {
-      "d": "17 декабря 2026",
+      "d": "18 декабря 2026",
       "t": "Итог голосования тренеров при определении лучшего игрока России-2...",
       "text": "«СЭ» определил лучшего футболиста 2026 года в России. Им стал вратарь «ПСЖ» и сборной России Матвей Сафонов (230 баллов).",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rfpl/news/itog-golosovaniya-trenerov-pri-opredelenii-luchshego-igroka-rossii-2026-2487475/"
     },
     {
-      "d": "17 декабря 2026",
+      "d": "18 декабря 2026",
       "t": "Итог голосования менеджеров при определении лучшего игрока России...",
       "text": "«СЭ» определил лучшего футболиста 2026 года в России. Им стал вратарь «ПСЖ» и сборной России Матвей Сафонов (230 баллов).",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rfpl/news/itog-golosovaniya-menedzherov-pri-opredelenii-luchshego-igroka-rossii-2026-2487473/"
     },
     {
-      "d": "17 декабря 2026",
+      "d": "18 декабря 2026",
       "t": "Итог голосования болельщиков при определении лучшего игрока Росси...",
       "text": "«СЭ» определил лучшего футболиста 2026 года в России. Им стал вратарь «ПСЖ» и сборной России Матвей Сафонов (230 баллов).",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rfpl/news/itog-golosovaniya-bolelschikov-pri-opredelenii-luchshego-igroka-rossii-2026-2487470/"
     },
     {
-      "d": "17 декабря 2026",
+      "d": "18 декабря 2026",
       "t": "Сафонов о признании лучшим игроком года в России: «Вратари такие ...",
       "text": "Голкипер «ПСЖ» Матвей Сафонов прокомментировал победу в премии «Лучший футболист России-2026» по версии «СЭ».",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rfpl/news/safonov-o-priznanii-luchshim-igrokom-goda-v-rossii-vratari-takie-prizy-poluchayut-nechasto-poetomu-dlya-menya-eto-osobenno-cenno-2487458/"
-    },
-    {
-      "d": "17 декабря 2026",
-      "t": "Сафонов — лучший футболист 2026 года по версии «СЭ»",
-      "text": "«СЭ» определил лучшего футболиста 2026 года в России.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/rfpl/news/safonov-luchshiy-futbolist-2026-goda-po-versii-se-2487461/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-17T23:39:56.708760Z"
+  "results_updated": "2026-12-18T02:44:21.334244Z"
 }
