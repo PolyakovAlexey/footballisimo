@@ -2,6 +2,13 @@
   "news": [
     {
       "d": "23 декабря 2026",
+      "t": "Глушаков о возможном переходе российского футбола в Азию: «Нужно ...",
+      "text": "Бывший полузащитник сборной России Денис Глушаков поделился с «СЭ» мнением о возможном переходе Российского футбольного союза в Аз...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rusteam/news/glushakov-o-vozmozhnom-perehode-rossiyskogo-futbola-v-aziyu-nuzhno-prinyat-vzveshennoe-reshenie-chtoby-ne-obzhechsya-2489279/"
+    },
+    {
+      "d": "23 декабря 2026",
       "t": "«Краснодар» и «Локомотив» проявляют интерес к нападающему сборной...",
       "text": "«Краснодар» и «Локомотив» интересуются нападающим сборной Парагвая Уго Адрианом Бенитесом, сообщает Sport24.",
       "src": "Спорт-Экспресс",
@@ -48,13 +55,6 @@
       "text": "Главный тренер «Балтики» Андрей Талалаев в интервью «СЭ» рассказал о проблемах с организацией товарищеских встреч на сборе в Турци...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/rfpl/news/talalaev-nekotorye-nazyvayut-menya-neudobnym-trenerom-a-ya-prosto-trebuyu-odinakovoy-otdachi-ot-vseh-2489116/"
-    },
-    {
-      "d": "23 декабря 2026",
-      "t": "«Это не поступок, это мем»: Генич и Игнашевич поспорили об итогах...",
-      "text": "В новогоднем выпуске шоу БЕТСИТИ «Кто здесь Царь?» известные футбольные комментаторы Константин Генич и Дмитрий Шнякин поспорили с...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/england/news/eto-ne-postupok-eto-mem-genich-i-ignashevich-posporili-ob-itogah-futbolnogo-goda-2489107/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-23T12:47:13.611224Z"
+  "results_updated": "2026-12-23T15:27:38.523427Z"
 }
