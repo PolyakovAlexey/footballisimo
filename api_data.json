@@ -2,6 +2,13 @@
   "news": [
     {
       "d": "28 декабря 2026",
+      "t": "«Лорьян» отдал защитника Менди в аренду в «Анже»",
+      "text": "«Анже» подписал арендное соглашение с защитником «Лорьяна» Формозом Менди. Оно рассчитано до конца сезона-2026/27.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/transfers/news/loryan-otdal-zaschitnika-mendi-v-arendu-v-anzhe-2490830/"
+    },
+    {
+      "d": "28 декабря 2026",
       "t": "Килиан Мбаппе — лучший футболист 2026 года по версии Globe Soccer...",
       "text": "Нападающий «Реала» Килиан Мбаппе стал обладателем главной награды премии Globe Soccer Awards — лучшему футболисту 2026 года. Церем...",
       "src": "Спорт-Экспресс",
@@ -48,13 +55,6 @@
       "text": "Игрок «ПСЖ» Витинья стал обладателем премии Globe Soccer Awards в номинации «Лучший полузащитник года».",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/france/news/vitinya-priznan-luchshim-poluzaschitnikom-2026-goda-po-versii-globe-soccer-awards-2490721/"
-    },
-    {
-      "d": "28 декабря 2026",
-      "t": "Хакими признан лучшим защитником 2026 года по версии Globe Soccer...",
-      "text": "Игрок «ПСЖ» Ашраф Хакими стал обладателем награды лучшему защитнику по итогам 2026 года по версии Globe Soccer Awards.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/france/news/hakimi-priznan-luchshim-zaschitnikom-2026-goda-po-versii-globe-soccer-awards-2490718/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-28T21:52:06.938400Z"
+  "results_updated": "2026-12-28T23:33:36.304983Z"
 }
