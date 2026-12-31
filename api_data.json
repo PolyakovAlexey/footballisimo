@@ -2,6 +2,13 @@
   "news": [
     {
       "d": "31 декабря 2026",
+      "t": "Паредес опередил Месси в голосовании за звание лучшего футболиста...",
+      "text": "Полузащитник «Бока Хуниорс» Леандро Паредес стал обладателем премии Rey de America по итогам 2026 года. Результаты голосования опу...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/foreign/news/leandro-paredes-operedil-lionelya-messi-v-golosovanii-za-zvanie-luchshego-futbolista-2026-goda-v-amerike-2491673/"
+    },
+    {
+      "d": "31 декабря 2026",
       "t": "«Наполи» объявил о переходе полузащитника «Коринтианса» Андре",
       "text": "Полузащитник сборной Бразилии Андре Луис Сантос Диас перешел из «Коринтианса» в «Наполи».",
       "src": "Спорт-Экспресс",
@@ -48,13 +55,6 @@
       "text": "Главный тренер «Манчестер Юнайтед» Маурисио Почеттино заявил, что трансферные планы клуба не изменились, несмотря на то что его ко...",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/football/england/news/pochettino-v-myu-priderzhivayutsya-prezhnego-kursa-na-usilenie-sostava-neskolko-uspeshnyh-rezultatov-nichego-ne-menyayut-2491547/"
-    },
-    {
-      "d": "31 декабря 2026",
-      "t": "Буффон о вратарях: «Это самая мазохистская позиция в футболе»",
-      "text": "Бывший вратарь сборной Италии Джанлуиджи Буффон рассказал о трудностях, связанных с игрой на этой позиции.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/italy/news/buffon-nazval-poziciyu-vratarya-samoy-slozhnoy-v-futbole-2491511/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2026-12-31T15:56:36.127606Z"
+  "results_updated": "2026-12-31T17:44:21.734212Z"
 }
