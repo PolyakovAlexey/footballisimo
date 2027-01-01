@@ -2,6 +2,27 @@
   "news": [
     {
       "d": "1 января 2027",
+      "t": "Пономарев рассказал, как Воронин организовал футболистам сборной ...",
+      "text": "Бывший защитник сборной СССР Владимир Пономарев рассказал историю о том, как полузащитник национальной команды Валерий Воронин обм...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/rfpl/news/ponomarev-rasskazal-kak-voronin-organizoval-futbolistam-sbornoy-sssr-vodku-v-tarelkah-2491791/"
+    },
+    {
+      "d": "1 января 2027",
+      "t": "Клубу Батракова разрешили тратить больше всех",
+      "text": "Федерация футбола Турции опубликовала обновленные лимиты расходов клубов на сезон-2026/27.",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/turkey/news/federaciya-futbola-turcii-opublikovala-obnovlennye-limity-rashodov-klubov-na-sezon-2026-27-2491793/"
+    },
+    {
+      "d": "1 января 2027",
+      "t": "Холанн рассказал, почему Бекхэму не понравился его рождественский...",
+      "text": "Нападающий «Манчестер Сити» Эрлинг Холанн рассказал об обмене рождественскими подарками с бывшим полузащитником сборной Англии Дэв...",
+      "src": "Спорт-Экспресс",
+      "url": "https://www.sport-express.ru/football/news/holann-rasskazal-pochemu-bekhemu-ne-ponravilsya-ego-rozhdestvenskiy-podarok-2491749/"
+    },
+    {
+      "d": "1 января 2027",
       "t": "Паредес опередил Месси в голосовании за звание лучшего футболиста...",
       "text": "Полузащитник «Бока Хуниорс» Леандро Паредес стал обладателем премии Rey de America по итогам 2026 года. Результаты голосования опу...",
       "src": "Спорт-Экспресс",
@@ -34,27 +55,6 @@
       "text": "Российский специалист Магомед Адиев назначен главным тренером сборной Казахстана.",
       "src": "Спорт-Экспресс",
       "url": "https://www.sport-express.ru/kazakhstan/football/news/adiev-stal-glavnym-trenerom-sbornoy-kazahstana-po-futbolu-2491608/"
-    },
-    {
-      "d": "1 января 2027",
-      "t": "Агент Батракова Кузьмичев встретится с руководством «Галатасарая»...",
-      "text": "Агент полузащитника «Галатасарая» и сборной России Алексея Батракова Владимир Кузьмичев рассказал о планах встретиться с руководст...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/turkey/news/agent-batrakova-kuzmichev-vstretitsya-s-rukovodstvom-galatasaraya-zimoy-2491602/"
-    },
-    {
-      "d": "1 января 2027",
-      "t": "«Дженоа» арендовала нападающего «Наполи» Лукку",
-      "text": "Нападающий «Наполи» и сборной Италии Лоренцо Лукка перешел в «Дженоа» на правах аренды.",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/italy/news/dzhenoa-arendovala-napadayuschego-napoli-lukku-2491585/"
-    },
-    {
-      "d": "1 января 2027",
-      "t": "Почеттино: «В «МЮ» придерживаются прежнего курса на усиление сост...",
-      "text": "Главный тренер «Манчестер Юнайтед» Маурисио Почеттино заявил, что трансферные планы клуба не изменились, несмотря на то что его ко...",
-      "src": "Спорт-Экспресс",
-      "url": "https://www.sport-express.ru/football/england/news/pochettino-v-myu-priderzhivayutsya-prezhnego-kursa-na-usilenie-sostava-neskolko-uspeshnyh-rezultatov-nichego-ne-menyayut-2491547/"
     }
   ],
   "odds": [
@@ -1005,5 +1005,5 @@
     }
   ],
   "odds_updated": "2026-07-19T22:04:43.038115Z",
-  "results_updated": "2027-01-01T05:51:06.612126Z"
+  "results_updated": "2027-01-01T14:02:40.027636Z"
 }
